@@ -1,0 +1,39 @@
+h1{
+    text-align: center;
+    color: rgb(255, 221, 0);
+}
+
+p{
+    text-align: center;
+    color: rgb(189, 57, 189);
+    margin: 6px;
+} 
+
+footer{
+    text-align: center;
+    color: rgb(68, 148, 68);
+    padding: 10px;
+}
+
+table{
+    border-collapse: collapse;
+    margin: auto;
+}
+
+th{
+    background-color: lightgreen;
+    border: 1px solid green;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+td{
+   border: 1px solid green;
+   text-align: center;
+   padding-left: 25px;
+   padding-right: 25px;
+   padding-top: 5px;
+   padding-bottom: 5px;
+}
